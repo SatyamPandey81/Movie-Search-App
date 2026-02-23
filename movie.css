@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(135deg, #2b5876, #4e4376);
+}
+
+/* main card */
+.container{
+    width: 90vw;
+    max-width: 37.5em;
+    padding: 3em 1.8em;
+    background-color: #201f28;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 0.6em;
+    box-shadow: 0 1.5em 3em rgba(0,0,0,0.4);
+}
+
+.container h1{
+    color: white;
+    margin-bottom: 30px;
+}
+/* search box */
+.search_container{
+    display: grid;
+    grid-template-columns: 9fr 3fr;
+    gap: 1.25em;
+}
+
+.search_container input,
+.search_container button{
+    font-size: 0.95em;
+    border-radius: 0.35em;
+    outline: none;
+}
+
+.search_container input{
+    background-color: transparent;
+    border: 1px solid #fff;
+    padding: 0.7em;
+    color: #fff;
+}
+
+.search_container input:focus{
+    border-color: #1b98e0;
+}
+
+.search_container button{
+    background-color: #1b98e0;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.search_container button:hover{
+    background-color: #147dc0;
+}
+
+/* result section */
+#result{
+    color: #fff;
+    margin-top: 1.5em;
+}
+
+/* movie info */
+.info{
+    display: grid;
+    grid-template-columns: 4fr 8fr;
+    gap: 1.2em;
+    align-items: center;
+}
+
+.poster{
+    width: 100%;
+    border-radius: 0.3em;
+}
+
+/* title */
+h2{
+    text-align: center;
+    font-size: 1.4em;
+    font-weight: 600;
+}
+
+/* rating */
+.ratings{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    margin: 0.6em 0;
+}
+
+.ratings img{
+    width: 1.2em;
+}
+
+.ratings h4{
+    font-size: 1.1em;
+    font-weight: 500;
+}
+
+/* details */
+.details{
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+    font-size: 0.9em;
+    opacity: 0.85;
+}
+
+/* genre */
+.genre{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    justify-content: center;
+    margin-top: 0.6em;
+}
+
+.genre div{
+    border: 1px solid #1b98e0;
+    padding: 0.3em 0.7em;
+    border-radius: 0.3em;
+    font-size: 0.8em;
+}
+
+/* plot & actors */
+h3{
+    margin-top: 1em;
+    font-weight: 500;
+}
+
+p{
+    font-size: 0.9em;
+    line-height: 1.6em;
+    opacity: 0.9;
+}
+
+/* messages */
+.msg{
+    text-align: center;
+    margin-top: 1em;
+    color: #ff6b6b;
+}
